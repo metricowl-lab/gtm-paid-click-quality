@@ -1,0 +1,5 @@
+homepage: "https://www.metricowl.co.uk/gtm-templates"
+documentation: "https://github.com/metricowl-lab/gtm-paid-click-quality#readme"
+versions:
+  - sha: 33091f24ab3fc3cec209aaefb184bb057f961174
+    changeNotes: Initial release.
