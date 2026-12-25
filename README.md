@@ -60,6 +60,7 @@ A verdict is pushed on landing, again after the timer if there was no sign of a 
 ## Things to know
 
 - **Consent:** the reuse and repeat checks keep a short click history in localStorage (`mo_paid_clicks`: the last 20 click IDs and times, and the latest verdict). By default it's only read and written with `ad_storage` consent. Without it, those two checks are skipped and the others still run.
+- **When consent is withdrawn:** the template stops reading and writing the history, but doesn't delete it. Have your consent banner run `localStorage.removeItem('mo_paid_clicks')` when advertising is refused, and list `mo_paid_clicks` in your cookie policy.
 - **Not a complete answer:** bots that click an ad but never load the page can't be seen in the browser. Compare ad clicks with GA4 sessions that carry a click ID to find those.
 - **Your own tests:** automated test runs will be flagged, as they should be.
 
